@@ -1,0 +1,14 @@
+name: Verify diffraction results
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+      - name: Print proof dependencies
+        run: lake env lean Audit.lean
+      - name: Recompute the support classification
+        run: python3 scripts/verify.py

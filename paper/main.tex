@@ -1,0 +1,149 @@
+\documentclass[11pt]{article}
+\usepackage[margin=28mm,a4paper]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue,pdftitle={Support and amplitude recovery for cyclic arrays of three dimers}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\D}{\mathcal D}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\dd}{\mathrm d}
+\title{\bfseries Support and amplitude recovery for\\ cyclic arrays of three dimers}
+\date{}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Support and amplitude recovery for\\[3pt] cyclic arrays of three dimers\par}
+\end{center}
+\begin{abstract}
+Cyclic diffraction from pairs of adjacent occupied sites has repeated distances, so each of several autocorrelation coefficients combines multiple amplitude products. We determine the complete real-amplitude ambiguity on a family of six-site supports in $\Z/(12q)$ for every integer $q\ge4$. Eight specified autocorrelation coefficients determine the signal up to a global sign, with an additional simultaneous exchange within the dimers exactly when their amplitude columns are proportional and the exchange is distinct. We characterize sufficient sets of central coefficients for a general connected system of side products. At period 48 we also recover an unknown support among all signals with at most six occupied sites. This holds for generic real targets and for every strictly positive target, even against signed competitors. The support argument reduces 163\,185 anchored configurations to two rival shapes and separates both by explicit polynomial identities. The algebra and the finite classification are accompanied by Lean~4 proofs.
+\end{abstract}
+\noindent{\small\textbf{Keywords}\quad crystallographic phase retrieval, periodic autocorrelation, sparse diffraction, homometry, formal verification.}
+
+\section{Measurement model and relation to prior work}
+Consider a real array $x$ on $\Z/N$. Its intensity and periodic autocorrelation are
+\[
+ I_k=\left|\sum_{t=0}^{N-1}x_t e^{-2\pi i kt/N}\right|^2,\qquad
+ C_d=\sum_{t=0}^{N-1}x_t x_{t+d}.
+\]
+Expansion of the squared modulus and the orthogonality of the $N$ Fourier characters give $C_d=N^{-1}\sum_k I_k e^{2\pi i kd/N}$. Here $C_{-d}=C_d$, so we use the folded distance $\delta(s,t)=\min(|s-t|,N-|s-t|)$ on representatives in $[0,N-1]$. For $0<d<N/2$, $C_d$ sums one product for each unordered pair at distance $d$. At $d=N/2$ in even period, the corresponding unordered sum equals $C_d/2$. These distinctions matter for signed signals because repeated products can cancel. The eight coefficients below are coordinates of the autocorrelation obtained from intensities. Acquiring eight detector pixels is a different measurement model.
+
+Bendory and Edidin formulate separate conjectures on distinguishing supports and recovering generic amplitudes on a known support \cite[Conjectures 4.8 and 4.11]{be}. They use the difference set folded by $d\sim-d$. We treat the real standard-coordinate model. For
+\[
+ S_q=\{0,1,3q,3q+1,7q,7q+1\}\subset\Z/(12q),\qquad q\ge4,
+\]
+the folded difference set contains $0,1$ and the nine elements of $\{3q,4q,5q\}+\{-1,0,1\}$. Its size is $11>6$. The gaps between successive dimer starts are $3q,4q,5q$. Their distinct lengths rule out a nonidentity rotational or reflectional stabilizer, since any such symmetry must send the three adjacent pairs to adjacent pairs, and must preserve the cyclic gap sequence up to rotation or reversal. Thus a global sign is the only intrinsic ambiguity on this fixed support. Section~\ref{sec:known} resolves the known-support question on this family. Section~\ref{sec:unknown} resolves the support question for the target $S_4$ against every support of size at most six.
+
+Collision-free uniqueness criteria \cite{ranieri} concern a different geometric regime. Edidin and Suresh prove bounds for sparsity in a generic basis and explicitly compare that model to the fixed standard basis \cite[Sec.\ 1.1.1]{es}. Jaganathan and Hassibi relate recovery from auto- and cross-correlations to common factors \cite{jh}. The degree-one common-factor ambiguity occurs explicitly in our fiber. Rank-one product completion and odd-cycle constraints are established tools \cite{ma}. Here the graph arises only after separating individual side products from sums at repeated distances. We use a finite signed-support screen for which distance multiplicities alone leave rival configurations.
+
+\section{Amplitude recovery from selected lags}\label{sec:known}
+Write the amplitudes at the two sites of dimer $i$ as $(a_i,b_i)$. A second signal has amplitudes $(A_i,B_i)$. All target sites are occupied. A side measurement is $a_i b_j$ with $i\ne j$. A central measurement is $a_i a_j+b_i b_j$. Suppose each selected side product has its own autocorrelation coefficient, and each selected central coefficient contains just the two indicated products. Let $H$ be the bipartite graph on the left and right copies of the dimer indices, with edge $L_iR_j$ for each retained side. Let $G$ be the simple undirected graph of retained centres on the indices. Graphs here have finitely many vertices, and there are at least three dimers.
+
+Call a pair of signals \emph{compatible} if either $(A_i,B_i)=e(a_i,b_i)$ for every $i$, or if there are constants $r,e$ such that $b_i=r a_i$ and $(A_i,B_i)=e(b_i,a_i)$ for every $i$, where $e\in\{-1,1\}$. The latter possibility expresses reversal of a common two-tap factor.
+
+\begin{theorem}\label{th:graph}
+Assume $H$ is connected and spans all left and right vertices. Every pair with equal retained data and nonzero target amplitudes is compatible if and only if $G$ is connected and contains an odd cycle. Failure of either graph condition on $G$ has a rational counterexample, even if every side product is retained.
+\end{theorem}
+\begin{proof}
+Every competitor coordinate is nonzero because it is incident to a measured, nonzero product. On edge $L_iR_j$ equality reads $A_i/a_i=b_j/B_j$. Connectivity of $H$ gives a common nonzero value $s$. Set $u_i=B_i/a_i$. The two signals at dimer $i$ now take the forms
+\[
+ (a_i,su_i a_i),\qquad (s a_i,u_i a_i).
+\]
+The competitor's central coefficient on $ij$ minus the target's is
+\begin{equation}\label{eq:factor}
+ (s^2-1)(1-u_i u_j)a_i a_j.
+\end{equation}
+If $s^2=1$, the competitor is $s$ times the target. Otherwise each edge of $G$ sends $u_i$ to its reciprocal. On an odd cycle this forces $u_i=u_i^{-1}$. Connectivity propagates the same sign $e$ everywhere. Substitution gives $b_i=se a_i$ and $(A_i,B_i)=e(b_i,a_i)$.
+
+For the converse, take $a_i=1$, $s=2$. On a disconnected $G$ choose $u_i=1$ on one component and $u_i=-1$ on the others. On a bipartite $G$ take $u_i=3$ on one colour class and $u_i=1/3$ on the other. In both constructions every retained central difference vanishes by \eqref{eq:factor}, and all side products agree. The left amplitudes $1$ and $2$ exclude a global sign. A signed swap would require all $u_i$ to be one common sign. Neither construction meets that requirement.
+\end{proof}
+For an array with a common dimer spacing, compatibility preserves the full diffraction. In the proportional case the signal polynomial is $P(z)(1+r z)$ and its swapped version is $P(z)(r+z)$, up to sign, with $P(z)=\sum_i a_i z^{t_i}$ for dimer starts $t_i$. Both factors have squared modulus $1+r^2+2r\Re z$ on $|z|=1$. This also proves sufficiency of the listed ambiguities in the physical model.
+
+\begin{theorem}\label{th:eight}
+On $S_q$, every real signal whose six target amplitudes are nonzero has exactly its compatible signals as competitors on the same support using the eight lags in Table~\ref{tab:lags}. A nonzero minor $a_i b_j-a_j b_i$ gives uniqueness up to sign. If $b_i=r a_i$ for all $i$, the fiber is $\{\pm x,\pm x^{\rm swap}\}$, with two distinct signals when $r=\pm1$ and four otherwise.
+\end{theorem}
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}ll@{\qquad}ll@{}}
+\toprule Lag & Coefficient & Lag & Coefficient\\ \midrule
+$3q+1$ & $a_0 b_1$ & $4q+1$ & $a_1 b_2$\\
+$4q-1$ & $a_2 b_1$ & $3q$ & $a_0a_1+b_0b_1$\\
+$5q+1$ & $a_2 b_0$ & $4q$ & $a_1a_2+b_1b_2$\\
+$3q-1$ & $a_1 b_0$ & $5q$ & $a_0a_2+b_0b_2$\\ \bottomrule
+\end{tabular}
+\caption{Retained coefficients for a three-dimer period of $12q$.}\label{tab:lags}
+\end{table}
+\begin{proof}
+Enumerating the fifteen unordered site pairs gives the table. The five side edges form the spanning path $L_0,R_1,L_2,R_0,L_1,R_2$. The three central edges are a triangle. Apply Theorem~\ref{th:graph} and the common-factor identity above. A swap is a global sign precisely for $r=\pm1$.
+\end{proof}
+Keeping the same side measurements and dropping any one centre makes the central graph bipartite. For example, remove $02$ and take $u=(3,1/3,3)$ in the proof of Theorem~\ref{th:graph}. The missing coefficient is $37$ for the target and $13$ for the competitor. Sharpness here concerns deletion of a central coefficient in this design. Optimizing over arbitrary combinations of lags, including zero lag, is a separate question.
+
+\section{Unknown support at period 48}\label{sec:unknown}
+Use $S=S_4=\{0,1,12,13,28,29\}$. Write $F_v$ for the sum over distinct unordered pairs with folded distance $v$, and let
+\[
+ \D=\{1,11,12,13,15,16,17,19,20,21\}.
+\]
+The conditions below refer only to these positive-distance sums, which are available from full intensity data. The zero-lag energy is not needed.
+
+\begin{theorem}\label{th:support}
+Suppose a target on $S$ has $F_v\ne0$ at every $v\in\D$ and
+\begin{equation}\label{eq:res}
+ F_{11}F_{19}\ne F_{12}F_{20},\qquad F_{13}F_{21}\ne F_{12}F_{20}.
+\end{equation}
+Every real competitor with at most six occupied sites and the same diffraction has support equivalent to $S$ under a translation or reflection. These conditions hold for every strictly positive target and on a nonempty Zariski-open subset of $\R^6$.
+\end{theorem}
+
+\begin{lemma}\label{lem:sieve}
+An occupied support with the given nonzero bins must have at least six sites. If it has exactly six, and every represented distance outside $\D$ occurs at least twice, then its support is dihedrally equivalent to one of
+\[
+ S,\quad T_1=\{0,1,12,16,29,33\},\quad T_2=\{0,1,13,17,28,32\}.
+\]
+\end{lemma}
+\begin{proof}
+The active unit lag provides an adjacent pair. Translate it to $0,1$ and sort the other coordinates. For five sites there are $\binom{46}{3}=15\,180$ possible tails. None covers $\D$. A smaller candidate containing an adjacent pair could be padded to five sites without losing a represented distance, which also rules it out. For six sites test all $\binom{46}{4}=163\,185$ increasing tails. For each tail count the fifteen unordered folded distances. Require all ten members of $\D$ to occur and discard the tail whenever an outside distance has multiplicity one. Exactly 222 tails pass coverage and ten pass both tests. The surviving tails are as follows.
+\[
+\begin{array}{c|rrrr}
+\text{shape}&\multicolumn{4}{c}{\text{tails following }0,1}\\ \hline
+ S &(12,13,28,29)&(12,13,32,33)&(16,17,28,29)&(16,17,36,37)\\
+   &(20,21,32,33)&(20,21,36,37)&&\\
+ T_1 &(12,16,29,33)&(16,20,33,37)&&\\
+ T_2 &(13,17,28,32)&(17,21,32,36)&&
+\end{array}
+\]
+Translating or reflecting the three representatives gives these rows. The finite exclusions are proved by the two supplied LRAT certificates checked from Lean. An independent enumeration in plain Python reproduces the rows and counts.
+\end{proof}
+\begin{proof}[Proof of Theorem~\ref{th:support}]
+Each occupied pair contributes a nonzero product. A singleton at an outside distance would therefore give a nonzero bin, whereas the target has zero there. This applies also at the half-period, where the measured coefficient is twice the unordered sum. Lemma~\ref{lem:sieve} applies without a sign restriction on the competitor.
+
+Denote the six amplitudes of a rival by $A,B,C,D,E,F$ in increasing site order. On $T_1$ the four bins $11,19,12,20$ are respectively $BC,AE,AC,BE$. Their products force $F_{11}F_{19}=F_{12}F_{20}$. On $T_2$ the bins $13,21,12,20$ are $AC,BE,BC,AE$, which force the other equality. Folded bins are invariant under all dihedral transformations. Both rivals are excluded by \eqref{eq:res}.
+
+To see when the tests hold, write the target on $S$ as $(a,b,c,d,e,f)$ in site order. Its central bins used here are $F_{12}=ac+bd$ and $F_{20}=ae+bf$. The four side bins $F_{11},F_{19},F_{13},F_{21}$ equal $bc,af,ad,be$. The two residuals have the expansions
+\begin{align*}
+ F_{12}F_{20}-F_{11}F_{19}&=(ac)(ae)+(bd)(ae)+(bd)(bf),\\
+ F_{12}F_{20}-F_{13}F_{21}&=(ac)(ae)+(ac)(bf)+(bd)(bf).
+\end{align*}
+When all amplitudes are positive, both residuals are positive and every required bin is positive. The product of the ten bins and the two residuals is a polynomial nonzero at $(1,1,1,1,1,1)$. Its nonvanishing set is the stated nonempty Zariski-open subset.
+\end{proof}
+\begin{corollary}
+A generic real signal on $S$ is determined among all signals in $\R^{48}$ of sparsity at most six by the full intensity, up to translation, reflection and global sign. For strictly positive targets the support conclusion is uniform. After aligning supports, the complete amplitude fiber is the one in Theorem~\ref{th:eight}.
+\end{corollary}
+\begin{proof}
+Combine Theorems~\ref{th:support} and~\ref{th:eight} after aligning a rival to $S$. Excluding proportional columns removes a proper algebraic subset. For example, the positive target $(1,2,3,4,5,6)$ meets the support tests and has first minor $1\cdot4-3\cdot2=-2$.
+\end{proof}
+
+\section{Reproducibility and scope}
+The project pins Lean 4.36.0 and uses its standard library. Run \texttt{lake build}, followed by \texttt{lake env lean Audit.lean}. The theorem \texttt{classify} starts with equality of measured products and sums. The theorem \texttt{eight\_lags} derives them from an actual cyclic pair sum for every $q\ge4$. The converse graph witnesses are rational, and their formulas embed in $\R$. For period 48, \texttt{recover\_support} proves the signed data test, \texttt{positive\_recovery} discharges that test for positive targets, and \texttt{orbit\_geometry} identifies the six normalized representatives of $S$. The Lean statements use normalized coordinates beginning with $0,1$. Fourier orthogonality, translation to these coordinates, padding smaller supports, and the Zariski-open interpretation are supplied in the manuscript.
+
+The finite search has four six-bit coordinates. The inequalities $1<a<b<c<d<48$ ensure that every subtracted coordinate difference lies in $[0,47]$. Both LRAT files are replayed with \texttt{bv\_check}. In this Lean release the LRAT checker uses native evaluation. The axiom audit records its compiler-trust declaration for each finite exclusion. The algebraic theorems use only Lean's standard logical axioms. To reproduce the finite search independently, run \texttt{python scripts/verify.py}; the script also compares the lag formulas with direct cyclic autocorrelation.
+
+The results concern exact intensities of noiseless real signals. The finite support classification is specific to period 48. Our arguments give neither a support classification at every period nor a noise threshold for distinguishing nearly vanishing products. The full conjectures for arbitrary supports remain outside these results.
+
+\begin{thebibliography}{9}
+\bibitem{be} T. Bendory and D. Edidin, Toward a mathematical theory of the crystallographic phase retrieval problem, \emph{SIAM J. Math. Data Sci.} \textbf{2} (2020), 809--839. \href{https://doi.org/10.1137/20M132136X}{doi:10.1137/20M132136X}. \href{https://arxiv.org/abs/2002.10081}{arXiv:2002.10081}.
+\bibitem{ranieri} J. Ranieri, A. Chebira, Y. M. Lu and M. Vetterli, Phase retrieval for sparse signals: uniqueness conditions (2013). \href{https://arxiv.org/abs/1308.3058}{arXiv:1308.3058}.
+\bibitem{es} D. Edidin and A. Suresh, The generic crystallographic phase retrieval problem, \emph{Appl. Comput. Harmon. Anal.} \textbf{84} (2026), 101888. \href{https://doi.org/10.1016/j.acha.2026.101888}{doi:10.1016/j.acha.2026.101888}. \href{https://arxiv.org/abs/2307.06835}{arXiv:2307.06835}.
+\bibitem{jh} K. Jaganathan and B. Hassibi, Reconstruction of signals from their autocorrelation and cross-correlation vectors, with applications to phase retrieval and blind channel estimation, \emph{IEEE Trans. Signal Process.} (2019). \href{https://doi.org/10.1109/TSP.2019.2911254}{doi:10.1109/TSP.2019.2911254}.
+\bibitem{ma} Y. Ma, A. Olshevsky, V. Saligrama and C. Szepesv\'ari, Gradient descent for sparse rank-one matrix completion for crowd-sourced aggregation of sparsely interacting workers (2019). \href{https://arxiv.org/abs/1904.11608}{arXiv:1904.11608}.
+\end{thebibliography}
+\end{document}

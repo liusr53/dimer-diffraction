@@ -1,0 +1,4 @@
+*.lrat binary
+*.pdf binary
+*.lean text eol=lf
+*.tex text eol=lf

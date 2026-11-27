@@ -1,0 +1,21 @@
+name = "dimer-diffraction"
+version = "1.0.0"
+defaultTargets = ["Dimer", "Aperture", "Sharpness", "Support48", "Recovery48", "Positive48"]
+
+[[lean_lib]]
+name = "Dimer"
+
+[[lean_lib]]
+name = "Aperture"
+
+[[lean_lib]]
+name = "Sharpness"
+
+[[lean_lib]]
+name = "Support48"
+
+[[lean_lib]]
+name = "Recovery48"
+
+[[lean_lib]]
+name = "Positive48"

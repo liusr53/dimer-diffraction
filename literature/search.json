@@ -1,0 +1,390 @@
+{
+  "date": "2026-11-28",
+  "scope": "Public metadata searches; API results are dated snapshots. The arXiv broad search was limited to the first 60 entries.",
+  "searches": [
+    {
+      "service": "arXiv",
+      "request": "https://export.arxiv.org/api/query?search_query=all%3A%22phase+retrieval%22+AND+%28all%3A%22autocorrelation%22+OR+all%3A%22crystallographic%22%29&max_results=60&sortBy=submittedDate",
+      "total": 29,
+      "returned": [
+        {
+          "title": "ConvexAD: differentiable phase retrieval with geometric regularization for high-strain, low-signal Bragg coherent diffraction imaging",
+          "url": "http://arxiv.org/abs/2611.05020v1"
+        },
+        {
+          "title": "Exact Amplitude Reconstruction in the Real Common-Phase Sector of Small-x Diffractive Energy Flow",
+          "url": "http://arxiv.org/abs/2609.22899v1"
+        },
+        {
+          "title": "Aberration sensing in fluorescence microscopy using quantum correlations",
+          "url": "http://arxiv.org/abs/2609.19806v1"
+        },
+        {
+          "title": "Resolving Tangling in Multi-Conformer Refinement via Iterative Projections",
+          "url": "http://arxiv.org/abs/2509.05189v1"
+        },
+        {
+          "title": "Two-photon microscopy through scattering media harnessing speckle autocorrelation",
+          "url": "http://arxiv.org/abs/2505.13747v1"
+        },
+        {
+          "title": "Homometric subsets of $\\mathbb{Z}_n$ with cardinality 5: classification and enumeration",
+          "url": "http://arxiv.org/abs/2412.08997v4"
+        },
+        {
+          "title": "The beltway problem over orthogonal groups",
+          "url": "http://arxiv.org/abs/2402.03787v2"
+        },
+        {
+          "title": "The generic crystallographic phase retrieval problem",
+          "url": "http://arxiv.org/abs/2307.06835v3"
+        },
+        {
+          "title": "Phase-Retrieval with Incomplete Autocorrelations Using Deep Convolutional Autoencoders",
+          "url": "http://arxiv.org/abs/2304.09303v2"
+        },
+        {
+          "title": "Autocorrelation analysis for cryo-EM with sparsity constraints: Improved sample complexity and projection-based algorithms",
+          "url": "http://arxiv.org/abs/2209.10531v2"
+        },
+        {
+          "title": "Full characterization of few-cycle superradiant pulses generated from a free-electron laser oscillator",
+          "url": "http://arxiv.org/abs/2208.11091v1"
+        },
+        {
+          "title": "Sparse multi-reference alignment: sample complexity and computational hardness",
+          "url": "http://arxiv.org/abs/2109.11656v1"
+        },
+        {
+          "title": "Sparse Multi-Reference Alignment : Phase Retrieval, Uniform Uncertainty Principles and the Beltway Problem",
+          "url": "http://arxiv.org/abs/2106.12996v3"
+        },
+        {
+          "title": "Support Recovery for Sparse Multidimensional Phase Retrieval",
+          "url": "http://arxiv.org/abs/2011.00619v2"
+        },
+        {
+          "title": "Toward a mathematical theory of the crystallographic phase retrieval problem",
+          "url": "http://arxiv.org/abs/2002.10081v2"
+        },
+        {
+          "title": "Recovering missing data in coherent diffraction imaging",
+          "url": "http://arxiv.org/abs/2002.02874v2"
+        },
+        {
+          "title": "Metrology of time-domain soft X-ray attosecond pulses and re-evaluation of pulse durations of three recent experiments",
+          "url": "http://arxiv.org/abs/1905.09526v1"
+        },
+        {
+          "title": "Element-specific soft X-ray spectroscopy, scattering and imaging studies of skyrmion-hosting compound Co$_8$Zn$_8$Mn$_4$",
+          "url": "http://arxiv.org/abs/1904.00477v1"
+        },
+        {
+          "title": "Using Convex Optimization of Autocorrelation with Constrained Support and Windowing for Improved Phase Retrieval Accuracy",
+          "url": "http://arxiv.org/abs/1804.06724v1"
+        },
+        {
+          "title": "Benchmark problems for phase retrieval",
+          "url": "http://arxiv.org/abs/1706.00399v3"
+        },
+        {
+          "title": "Sparse phase retrieval of one-dimensional signals by Prony's method",
+          "url": "http://arxiv.org/abs/1701.08947v1"
+        },
+        {
+          "title": "Blind Deconvolution with Additional Autocorrelations via Convex Programs",
+          "url": "http://arxiv.org/abs/1701.04890v1"
+        },
+        {
+          "title": "Phase-Retrieved Tomography enables imaging of a Tumor Spheroid in Mesoscopy Regime",
+          "url": "http://arxiv.org/abs/1610.06847v1"
+        },
+        {
+          "title": "Reconstruction of signals from their autocorrelation and cross-correlation vectors, with applications to phase retrieval and blind channel estimation",
+          "url": "http://arxiv.org/abs/1610.02620v1"
+        },
+        {
+          "title": "Single-shot diffraction-limited imaging through scattering layers via bispectrum analysis",
+          "url": "http://arxiv.org/abs/1608.05200v2"
+        },
+        {
+          "title": "Orthogonal Matrix Retrieval in Cryo-Electron Microscopy",
+          "url": "http://arxiv.org/abs/1412.0494v2"
+        },
+        {
+          "title": "Phase Retrieval for Sparse Signals: Uniqueness Conditions",
+          "url": "http://arxiv.org/abs/1308.3058v2"
+        },
+        {
+          "title": "Bit retrieval: intractability and application to digital watermarking",
+          "url": "http://arxiv.org/abs/math/0309387v1"
+        },
+        {
+          "title": "Phase retrieval by iterated projections",
+          "url": "http://arxiv.org/abs/math/0111080v1"
+        }
+      ]
+    },
+    {
+      "service": "arXiv",
+      "request": "https://export.arxiv.org/api/query?search_query=all%3A%22phase+retrieval%22+AND+%28all%3A%22dimer%22+OR+all%3A%22dimers%22%29&max_results=50",
+      "total": 1,
+      "returned": [
+        {
+          "title": "Identifying topology of leaky photonic lattices with machine learning",
+          "url": "http://arxiv.org/abs/2308.14407v1"
+        }
+      ]
+    },
+    {
+      "service": "arXiv",
+      "request": "https://export.arxiv.org/api/query?search_query=all%3A%22crystallographic+phase+retrieval%22+AND+%28all%3A%22support%22+OR+all%3A%22autocorrelation%22%29&max_results=50",
+      "total": 4,
+      "returned": [
+        {
+          "title": "The beltway problem over orthogonal groups",
+          "url": "http://arxiv.org/abs/2402.03787v2"
+        },
+        {
+          "title": "Phase retrieval by iterated projections",
+          "url": "http://arxiv.org/abs/math/0111080v1"
+        },
+        {
+          "title": "Homometric subsets of $\\mathbb{Z}_n$ with cardinality 5: classification and enumeration",
+          "url": "http://arxiv.org/abs/2412.08997v4"
+        },
+        {
+          "title": "Sparse Multi-Reference Alignment : Phase Retrieval, Uniform Uncertainty Principles and the Beltway Problem",
+          "url": "http://arxiv.org/abs/2106.12996v3"
+        }
+      ]
+    },
+    {
+      "service": "arXiv",
+      "request": "https://export.arxiv.org/api/query?search_query=all%3A%22phase+retrieval%22+AND+%28all%3A%22selected+lags%22+OR+all%3A%22incomplete+autocorrelation%22%29&max_results=50",
+      "total": 1,
+      "returned": [
+        {
+          "title": "Phase-Retrieval with Incomplete Autocorrelations Using Deep Convolutional Autoencoders",
+          "url": "http://arxiv.org/abs/2304.09303v2"
+        }
+      ]
+    },
+    {
+      "service": "GitHub repositories",
+      "request": "https://api.github.com/search/repositories?q=%22crystallographic+phase+retrieval%22&per_page=15",
+      "total": 0,
+      "returned": []
+    },
+    {
+      "service": "GitHub repositories",
+      "request": "https://api.github.com/search/repositories?q=%22phase+retrieval%22+sparse&per_page=12",
+      "total": 18,
+      "returned": [
+        "GauriJagatap/model-copram",
+        "shibaoshun/PRNet",
+        "MathJtYou/Phase-Retrieval",
+        "dynames0098/binary-sparse-phase-retrieval-SA",
+        "Aragornll-Zhang/spec_sparse_pr",
+        "liuzq09/PRI_SPCA",
+        "JLi2023/TPower",
+        "huizhangyang/Sparsity-based-Phase-Retrieval",
+        "tienmt/sparse_Bayes_phase_retrieval",
+        "fawuuu/hwf",
+        "fawuuu/mirror_spr",
+        "Brook1711/Phase_Retrieval_Sparse_Adaptive_Matching_Pursuit"
+      ]
+    },
+    {
+      "service": "GitHub repositories",
+      "request": "https://api.github.com/search/repositories?q=%22phase+retrieval%22+Lean&per_page=12",
+      "total": 3,
+      "returned": [
+        "lukasliehr/Operator-Phase-Retrieval",
+        "josefgreilhuber/DiscretePhaseRetrieval",
+        "rkka02/phase-retrieval-4d-5"
+      ]
+    },
+    {
+      "service": "GitHub repositories",
+      "request": "https://api.github.com/search/repositories?q=%22phase+retrieval%22+dimer&per_page=12",
+      "total": 0,
+      "returned": []
+    },
+    {
+      "service": "GitHub repositories",
+      "request": "https://api.github.com/search/repositories?q=%22phase+retrieval%22+%22period+48%22",
+      "total": 0,
+      "returned": []
+    },
+    {
+      "service": "GitHub repositories",
+      "request": "https://api.github.com/search/repositories?q=%2212%2C13%2C28%2C29%22+%22phase+retrieval%22",
+      "total": 0,
+      "returned": []
+    },
+    {
+      "service": "OpenAlex citing works",
+      "request": "https://api.openalex.org/works?filter=cites%3AW3087754430&per_page=100&select=title%2Cdoi%2Cpublication_year%2Cids",
+      "total": 30,
+      "returned": [
+        {
+          "title": "Dihedral Multi-Reference Alignment",
+          "doi": "https://doi.org/10.1109/tit.2022.3146488",
+          "year": 2022
+        },
+        {
+          "title": "Autocorrelation analysis for cryo-EM with sparsity constraints: Improved sample complexity and projection-based algorithms",
+          "doi": "https://doi.org/10.1073/pnas.2216507120",
+          "year": 2023
+        },
+        {
+          "title": "The Sample Complexity of Sparse Multireference Alignment and Single-Particle Cryo-Electron Microscopy",
+          "doi": "https://doi.org/10.1137/23m155685x",
+          "year": 2024
+        },
+        {
+          "title": "The stability of generalized phase retrieval problem over compact groups",
+          "doi": "https://doi.org/10.1016/j.acha.2025.101838",
+          "year": 2025
+        },
+        {
+          "title": "Sparse Multi-Reference Alignment: Phase Retrieval, Uniform Uncertainty Principles and the Beltway Problem",
+          "doi": "https://doi.org/10.1007/s10208-022-09584-6",
+          "year": 2022
+        },
+        {
+          "title": "Sparse Multi-Reference Alignment: Sample Complexity and Computational Hardness",
+          "doi": "https://doi.org/10.1109/icassp43922.2022.9746298",
+          "year": 2022
+        },
+        {
+          "title": "Algebraic Theory of Phase Retrieval",
+          "doi": "https://doi.org/10.1090/noti2540",
+          "year": 2022
+        },
+        {
+          "title": "A Transversality Theorem for Semi-Algebraic Sets with Application to Signal Recovery from the Second Moment and Cryo-EM",
+          "doi": "https://doi.org/10.1007/s10208-025-09736-4",
+          "year": 2025
+        },
+        {
+          "title": "The generic crystallographic phase retrieval problem",
+          "doi": "https://doi.org/10.1016/j.acha.2026.101888",
+          "year": 2026
+        },
+        {
+          "title": "Phase Retrieval with Semialgebraic and ReLU Neural Network Priors",
+          "doi": "https://doi.org/10.1137/23m161731x",
+          "year": 2025
+        },
+        {
+          "title": "Signal recovery from a few linear measurements of its high-order spectra",
+          "doi": "https://doi.org/10.1016/j.acha.2021.10.003",
+          "year": 2021
+        },
+        {
+          "title": "No existence of a linear algorithm for the one-dimensional Fourier phase retrieval",
+          "doi": "https://doi.org/10.1016/j.jco.2024.101886",
+          "year": 2024
+        },
+        {
+          "title": "Finite alphabet phase retrieval",
+          "doi": "https://doi.org/10.1016/j.acha.2023.04.005",
+          "year": 2023
+        },
+        {
+          "title": "The beltway problem over orthogonal groups",
+          "doi": "https://doi.org/10.1016/j.acha.2024.101723",
+          "year": 2024
+        },
+        {
+          "title": "Bispectrum Unbiasing for Dilation-Invariant Multi-Reference Alignment",
+          "doi": "https://doi.org/10.1109/tsp.2024.3420930",
+          "year": 2024
+        },
+        {
+          "title": "Near-Optimal Bounds for Signal Recovery from Blind Phaseless Periodic Short-Time Fourier Transform",
+          "doi": "https://doi.org/10.1007/s00041-022-09983-x",
+          "year": 2022
+        },
+        {
+          "title": "On Discrete Groups of Euclidean Isometries: Representation Theory, Harmonic Analysis and Splitting Properties",
+          "doi": "https://doi.org/10.1007/s00041-023-10050-2",
+          "year": 2023
+        },
+        {
+          "title": "Power Spectrum Unbiasing for Dilation-Invariant Multi-reference Alignment",
+          "doi": "https://doi.org/10.1007/s00041-023-10023-5",
+          "year": 2023
+        },
+        {
+          "title": "Homometric subsets of Zn with cardinality 5: classification and enumeration",
+          "doi": "https://doi.org/10.1016/j.disc.2026.115400",
+          "year": 2026
+        },
+        {
+          "title": "Bivariate retrieval from intensity of cross-correlation",
+          "doi": "https://doi.org/10.1016/j.sigpro.2023.109267",
+          "year": 2023
+        },
+        {
+          "title": "Robust recovery of nearly-sparse complex signals from phaseless measurements in the presence of noise",
+          "doi": "https://doi.org/10.1016/j.dsp.2025.105073",
+          "year": 2025
+        },
+        {
+          "title": "Sparse multi-reference alignment: sample complexity and computational hardness",
+          "doi": "https://doi.org/10.48550/arxiv.2109.11656",
+          "year": 2021
+        },
+        {
+          "title": "Phase retrieval from integrated intensity of auto-convolution",
+          "doi": "https://doi.org/10.1016/j.sigpro.2024.109464",
+          "year": 2024
+        },
+        {
+          "title": "Deterministic fast and stable phase retrieval in multiple dimensions",
+          "doi": "https://doi.org/10.48550/arxiv.2407.01350",
+          "year": 2024
+        },
+        {
+          "title": "Topics in combinatorial phase retrieval",
+          "doi": "https://doi.org/10.32469/10355/105889",
+          "year": 2024
+        },
+        {
+          "title": "Reconstruction of Approximately k-Sparse Complex Vectors from Few Phaseless Measurements",
+          "doi": "https://doi.org/10.1007/s00034-026-03719-8",
+          "year": 2026
+        },
+        {
+          "title": "Unit Actions on Homometric Five-Point Subsets of Cyclic Groups: Orbit and fixed-point refinement of the seven-family classification",
+          "doi": "https://doi.org/10.48550/arxiv.2608.11414",
+          "year": 2026
+        },
+        {
+          "title": "Expectation Propagation Methods for Approximate Inference in Linear Estimation Problems",
+          "doi": null,
+          "year": 2021
+        },
+        {
+          "title": "Low-Rank Matrix Recovery by Constrained Projective Measurements and Its Applications to Quantum Tomography",
+          "doi": "https://doi.org/10.1007/s00041-026-10306-7",
+          "year": 2026
+        },
+        {
+          "title": "Proximal Tensor-Free Approach to Bilinear Inverse Problems",
+          "doi": null,
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "service": "GitHub code search",
+      "query": "\"12,13,28,29\" \"phase retrieval\"",
+      "http_status": 401,
+      "detail": "Requires authentication; no code search results."
+    }
+  ]
+}
